@@ -1,0 +1,21 @@
+{
+  "name": "chaistrap",
+  "description": "Lightweight utility CSS engine like Tailwind (by Rohit Chornele)",
+  "version": "1.1.0",
+  "main": "dist/chaistrap.umd.js",
+  "module": "dist/chaistrap.esm.js",
+  "type": "module",
+  "scripts": {
+    "build": "rollup -c"
+  },
+  "keywords": [
+    "chaistrap",
+    "chaiwind",
+    "chai-tailwind"
+  ],
+  "author": "Rohit Chornele",
+  "license": "MIT",
+  "devDependencies": {
+    "rollup": "^4.59.1"
+  }
+}
